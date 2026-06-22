@@ -28,4 +28,4 @@ RSC-22665
     Sleep    2s
     Fetch RSC PS Gx Trace
     Wait For CCA Initial Line For Session   ${LOCAL_TRACE_FILE}    ${SESSION_ID}   30s   1s
-    Print Latest CCA Initial Trace For Session    ${LOCAL_TRACE_FILE}    ${SESSION_ID}   18
+
